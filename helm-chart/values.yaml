@@ -1,0 +1,15 @@
+replicaCount: 1
+
+image:
+  repository: your-registry/app
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8080
+
+prometheus:
+  annotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "8080"
