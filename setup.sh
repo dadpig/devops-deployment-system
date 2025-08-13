@@ -3,7 +3,7 @@
 set -e
 
 # Start Minikube
-minikube start --driver=docker
+minikube start --driver=podman
 
 # Set kube context
 kubectl config use-context minikube
