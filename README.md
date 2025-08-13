@@ -1,5 +1,9 @@
 # Kubernetes Deployment System
-
+## Pre-Requirement
+- brew install podman
+- brew install minikube
+- brew install kubectl
+  
 ## Tech Stack
 - Jenkins (CI/CD)
 - Helm (Kubernetes packaging)
